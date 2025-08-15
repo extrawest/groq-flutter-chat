@@ -157,6 +157,11 @@ lib/
 - **Testing**: Unit and integration test coverage
 - **CI/CD**: Automated build and deployment pipeline
 
-## License
+## 📝 License
 
-This is a demonstration project for educational purposes. Please ensure you comply with GROQ's API terms of service.
+This project is licensed under the BSD-3-Clause license License - see the [LICENSE](LICENSE.txt) file for details.
+
+## 👥 Authors
+
+Created by Oleksandr Kholiavko  
+[Extrawest.com](https://extrawest.com), 2025
