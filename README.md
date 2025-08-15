@@ -2,6 +2,10 @@
 
 A Flutter chat application with AI integration using GROQ API. Built with clean architecture, BLoC state management, and dependency injection.
 
+
+https://github.com/user-attachments/assets/112de418-6213-4c67-a39f-4ca981f0c996
+
+
 ## Features
 
 - **GROQ AI Integration**: Real-time chat with GROQ's LLaMA model
